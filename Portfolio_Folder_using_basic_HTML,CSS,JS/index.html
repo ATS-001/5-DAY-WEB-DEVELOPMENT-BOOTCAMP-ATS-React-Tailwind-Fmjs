@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aaron Thalakkottor Sooraj | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <button class="menu-btn" onclick="toggleMenu()">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" onclick="toggleMenu()">About</a>
+        <a href="#projects" onclick="toggleMenu()">Projects & Skills</a>
+        <a href="#contact" onclick="toggleMenu()">Contact</a>
+      </div>
+    </nav>
+    <h1 class="myClass">My Portfolio</h1>
+    <p>Welcome to my Portfolio page. I'm a Web-Developer learning HTML.</p>
+  </header>
+
+  <section class="section1">
+    <div class="left">
+      <h1>Aaron Thalakkottor Sooraj</h1>
+      <p>"Building creative digital systems where technology, AI, design, and storytelling intersect."</p>
+    </div>
+    <div class="right">
+      <img src="https://m.media-amazon.com/images/I/51pV9tRt+ZL._AC_UF1000,1000_QL80_.jpg" alt="Profile image">
+    </div>
+  </section>
+
+  <section id="about" class="section2">
+    <h2>About</h2>
+    <p>I have build this simple HTML Webpage using basics; tags, lists and forms</p>
+    <p>I'm pursuing Btech CSE at Vidya Academy of Science and Technology, Thalakkottukara, Thrissur</p>
+    <p>This Website is created for the cause of the Webinar series conducted by inovus iedc on 12-16th June 2026</p>
+  </section>
+
+  <section id="projects" class="sectionTwo">
+    <div class="projectList">
+      <h2 class="myClass">Projects</h2>
+      <ul>
+        <li><a href="aaronts127pdz.vercel.app">Personal Portfolio/Resume</a></li>
+        <li><a href="https://hexnicai.vercel.app/">HexnicAI</a></li>
+        <li><a href="#">C-WATS</a></li>
+        <li>ETC.</li>
+      </ul>
+    </div>
+    <div class="skillsList">
+      <h2 class="myClass">Skills</h2>
+      <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>C</li>
+        <li>C#</li>
+        <li>Linux ShellScript</li>
+        <li>MySql</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="sectionThree">
+    <h2 class="myClass">Contact</h2>
+    <form onsubmit="event.preventDefault(); FillForm();">
+      <label>Name :</label>
+      <input type="text" id="name">
+      <label>Email :</label>
+      <input type="text" id="email">
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <div class="card" style="display: none; background: #ffffff; color: #030303; padding: 20px; text-align: center; border: 1px solid #ccc; max-width: 300px; margin: 20px auto; border-radius: 4px;">
+    <h3>Aaron Thalakkottor Sooraj</h3>
+    <p>VibeCoder</p>
+    <p>Socials</p>
+    <a href="aaronts127pdz.vercel.app">Personal Portfolio/Resume</a> | 
+    <a href="https://www.linkedin.com/in/aaronts127pdz/">LinkedIn</a> | 
+    <a href="https://github.com/ATS-001">GitHub</a>
+    <a href="https://x.com/ATSpdz">X(Twitter)</a> | 
+    <a href="https://www.youtube.com/@ats_pdz">YouTube</a>
+  </div>
+
+  <footer>
+    <button onclick="location.href='aaronts127pdz.vercel.app';">Visit My Website</button>
+    <button onclick="modeChange();">Change Background</button>
+    <button onclick="vis();">My Card</button>
+    <span>©ATS_PDZ Since 2023 | ALL RIGHTS RESERVED.</span>
+  </footer>
+
+</body>
+
+</html>
