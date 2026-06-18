@@ -175,7 +175,7 @@ function App() {
       {/* FOOTER */}
       <footer className="flex flex-col items-center gap-3.5 p-8 bg-[#514f4f] text-[#f7f7f7] rounded-t-3xl mt-8 shadow-inner">
         <div className="flex flex-wrap gap-3 justify-center">
-          <button onClick={() => window.location.href='https://vercel.app'} className={btnClass}>Visit My Website</button>
+          <button onClick={() => window.location.href='https://aaronts127pdz.vercel.app/'} className={btnClass}>Visit My Website</button>
           <button onClick={() => setDarkTextMode(!darkTextMode)} className={btnClass}>Change Text Mode</button>
           <button onClick={() => setShowCard(!showCard)} className={btnClass}>My Card</button>
         </div>
