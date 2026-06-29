@@ -1,6 +1,6 @@
 # 🚀 5-Day Web Development Bootcamp Portfolio
 
-Welcome to my comprehensive project repository for the **5-Day Web Development Bootcamp** organized by **MuLearn GECI × INOVUS LABS IEDC**. This project details the step-by-step evolution of my personal portfolio—advancing from standard static HTML semantic layout scaffolding to a fully styled, modular, interactive, and responsive React application optimized with utility-first Tailwind CSS.
+Welcome to my comprehensive project repository for the **5-Day Web Development Bootcamp** organized by **MuLearn GECI × INOVUS LABS IEDC ×  Kristu Jyoti College**. This project details the step-by-step evolution of my personal portfolio—advancing from standard static HTML semantic layout scaffolding to a fully styled, modular, interactive, and responsive React application optimized with utility-first Tailwind CSS.
 
 ---
 
